@@ -1,0 +1,9 @@
+build/
+dist/
+debug/
+nbproject/private/
+*.o
+*.d
+*.elf
+*.hex
+*.map
